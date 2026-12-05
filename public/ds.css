@@ -135,3 +135,4 @@ code,kbd,.mono{font-family:var(--mono);font-size:.92em}
 @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 hr.sep{border:0;border-top:1px solid var(--border);margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+p a,dd a,li a,.proof a{text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}
