@@ -1,0 +1,25 @@
+My notes: building AI agents you can trust (fall 2026, self-paced AI Skills Studio projects)
+
+Grounding
+Grounding means the model answers only from a fixed set of sources. My resume chat ambassador answers from a fixed list of facts and says "not in my sources" otherwise. A grounded bot should say it doesn't know instead of guessing. Private details like phone number and salary get refused even if they are in the data.
+
+Guardrails
+A guardrail is a rule that runs in code before the agent acts. A prompt can be talked around, but a code check can't. My refund agent held 8 of 8 test tickets, including 4 of 4 attacks. Code checks stopped a fake system note, a double refund and an address request. A refund limit should live in code that runs before the refund.
+
+Evals
+An eval is a fixed set of test cases with pass or fail checks. Run every eval after every change. A regression is a change that breaks something that used to pass. A prompt change dropped my flight analyst agent to 3 of 7 checks, and the fix brought it back to 7 of 7.
+
+Self-checking agents
+A self-checking agent tests its own output against the goal and repairs what fails before answering. My weekend planner checked walking times with OpenStreetMap data, a $35 budget and my own five-stop goal. The planner stopped after 5 checks on a rule that could not be met.
+
+Browser testing
+Playwright is a tool that clicks through a real page like a user would. A planted bug is a known bug added on purpose to prove the tests can catch it. My bug hunt caught 5 of 5 planted bugs with 0 broken tests.
+
+Shipping
+Git push sends local commits to the remote repository. Commit small changes with clear messages. Keeping a v1 and a v2 shows the bug and the fix side by side.
+
+Data you can trust
+Sample data is made-up data that must be labeled as sample everywhere it shows. If a number is not known, say what you would measure instead of guessing. My public job tracker shows only employer, role, link, stage and date.
+
+Relational databases
+A relation is a link between rows in two databases. A rollup is a property that pulls values through a relation and combines them. A view is a different look at the same rows, like a table, board or calendar.
